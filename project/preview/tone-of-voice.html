@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- @dsCard group="Brand" name="Tone of voice" subtitle="On-brand vs avoid" viewport="700x240" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tone of voice</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 22px 26px; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0 0 14px; font-weight: 500; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card { padding: 14px 16px; border-radius: 10px; }
+  .card .head { font-family: var(--font-heading); font-weight: 500; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+  .card .head::before { content: ""; width: 8px; height: 8px; border-radius: 999px; }
+  .yes { background: #f6faea; color: var(--esp-blue); }
+  .yes .head::before { background: #6f9214; }
+  .no  { background: #fdf1ee; color: #5e1a0c; }
+  .no .head::before { background: #b3361f; }
+  .ex { font-family: var(--font-heading); font-weight: 300; font-size: 13.5px; line-height: 1.55; }
+</style>
+</head>
+<body>
+  <h3>Tone — Brave but Intelligent · Trustworthy &amp; Caring</h3>
+  <div class="grid">
+    <div class="card yes"><div class="head">Yes</div><p class="ex">"WE ARE HERE — adding value to the renewable energy transition."</p></div>
+    <div class="card no"><div class="head">Avoid</div><p class="ex">"Unleash next-gen synergies in the renewables space."</p></div>
+    <div class="card yes"><div class="head">Yes</div><p class="ex">"Always backed-up in the field, by their team members all over the world."</p></div>
+    <div class="card no"><div class="head">Avoid</div><p class="ex">"Our world-class staff drive transformative outcomes."</p></div>
+  </div>
+</body>
+</html>

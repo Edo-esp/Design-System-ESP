@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP Renewables — LinkedIn posts</title>
+<link rel="stylesheet" href="posts.css">
+</head>
+<body>
+<div class="toolbar">
+  <img src="../../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+  <div>
+    <div class="t">LinkedIn presence — 5 posts</div>
+    <div class="sub">Portrait 1080 × 1350 · photo + glow</div>
+  </div>
+  <div class="spacer"></div>
+  <div class="hint">'We Are Here'</div>
+</div>
+
+<div class="gallery">
+
+  <!-- 1 — THE STATEMENT -->
+  <div class="slot">
+    <div class="framebox">
+      <article class="post" data-screen-label="Post 1" data-label="Statement">
+        <div class="photo" style="background-image:url(../../assets/imagery/offshore-windfarm-platform.jpg)"></div>
+        <div class="scrim"></div>
+        <div class="glow"></div>
+        <div class="inner">
+          <img class="logo" src="../../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+          <div class="body">
+            <div class="eyebrow">Connected by energy</div>
+            <h1 class="statement">'We Are Here'</h1>
+            <p>Adding value to the renewable energy transition.</p>
+            <div class="rule">www.esp-renewables.com</div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="cap"><b>01 · Statement</b><span>brand</span></div>
+  </div>
+
+  <!-- 2 — THE MOTTO -->
+  <div class="slot">
+    <div class="framebox">
+      <article class="post" data-screen-label="Post 2" data-label="Motto">
+        <div class="photo" style="background-image:url(../../assets/imagery/helicopter-rescue-team.jpg)"></div>
+        <div class="scrim"></div>
+        <div class="glow"></div>
+        <div class="inner">
+          <img class="logo" src="../../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+          <div class="body">
+            <div class="eyebrow">ESP Renewables</div>
+            <h1>Strength by Knowledge</h1>
+            <p>Experts to rely on — always backed up in the field, by their team all over the world.</p>
+            <div class="rule">www.esp-renewables.com</div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="cap"><b>02 · Motto</b><span>people</span></div>
+  </div>
+
+  <!-- 3 — CONNECTED BY ENERGY -->
+  <div class="slot">
+    <div class="framebox">
+      <article class="post" data-screen-label="Post 3" data-label="Connected">
+        <div class="photo" style="background-image:url(../../assets/imagery/solar-farm-aerial.jpg)"></div>
+        <div class="scrim"></div>
+        <div class="glow"></div>
+        <div class="inner">
+          <img class="logo" src="../../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+          <div class="body">
+            <div class="eyebrow">Who are we?</div>
+            <h1>Connected by energy</h1>
+            <p>A trusting network of passionate experts, excited to support renewable projects.</p>
+            <div class="rule">www.esp-renewables.com</div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="cap"><b>03 · Connected</b><span>solar</span></div>
+  </div>
+
+  <!-- 4 — EXPERIENCE -->
+  <div class="slot">
+    <div class="framebox">
+      <article class="post" data-screen-label="Post 4" data-label="Experience">
+        <div class="photo" style="background-image:url(../../assets/imagery/offshore-turbine-vessel.jpg)"></div>
+        <div class="scrim"></div>
+        <div class="glow tr"></div>
+        <div class="inner">
+          <img class="logo" src="../../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+          <div class="body">
+            <div class="eyebrow">15+ years' experience</div>
+            <h1>Your partner across the lifecycle</h1>
+            <p>From the early tender stage, through operations, to decommissioning.</p>
+            <div class="chips">
+              <span class="on">Tender</span><span>Engineering</span><span>Construction</span><span>O&amp;M</span><span>Decommissioning</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="cap"><b>04 · Lifecycle</b><span>offshore</span></div>
+  </div>
+
+  <!-- 5 — FOCUS AREAS -->
+  <div class="slot">
+    <div class="framebox">
+      <article class="post" data-screen-label="Post 5" data-label="Focus areas">
+        <div class="photo" style="background-image:url(../../assets/imagery/onshore-substation.jpg)"></div>
+        <div class="scrim"></div>
+        <div class="glow"></div>
+        <div class="inner">
+          <img class="logo" src="../../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+          <div class="body">
+            <div class="eyebrow">What we focus on</div>
+            <h1>Seven focus areas, one network</h1>
+            <div class="chips">
+              <span>(Offshore) AC &amp; DC substations</span><span>Offshore wind</span><span>Onshore wind</span><span>Grid operations</span><span>Storage (BESS)</span><span>Hydrogen</span><span>Solar</span>
+            </div>
+            <div class="rule">www.esp-renewables.com</div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="cap"><b>05 · Focus areas</b><span>substation</span></div>
+  </div>
+
+</div>
+
+<div id="exportStage" style="display:none"></div>
+
+<script>
+  // Export one post at native 1080×1350 for a clean PNG capture.
+  function exportOne(n) {
+    document.body.classList.add('exporting');
+    const posts = document.querySelectorAll('.gallery .post');
+    const stage = document.getElementById('exportStage');
+    stage.style.display = 'block';
+    stage.innerHTML = '';
+    const clone = posts[n].cloneNode(true);
+    clone.style.transform = 'none';
+    stage.appendChild(clone);
+    document.documentElement.style.background = '#000';
+    document.body.style.background = '#000';
+    window.scrollTo(0, 0);
+  }
+  function showGallery() {
+    document.body.classList.remove('exporting');
+    document.getElementById('exportStage').style.display = 'none';
+    document.getElementById('exportStage').innerHTML = '';
+  }
+  // Click a thumbnail to preview it large in a new state (simple zoom).
+  document.querySelectorAll('.framebox').forEach((fb, i) => {
+    fb.addEventListener('click', () => {
+      const isBig = fb.classList.toggle('big');
+      const post = fb.querySelector('.post');
+      if (isBig) {
+        fb.style.position = 'fixed'; fb.style.inset = '0'; fb.style.width = '100vw'; fb.style.height = '100vh';
+        fb.style.zIndex = '200'; fb.style.borderRadius = '0'; fb.style.background = '#000';
+        fb.style.display = 'flex'; fb.style.alignItems = 'center'; fb.style.justifyContent = 'center';
+        const s = Math.min(window.innerWidth / 1080, window.innerHeight / 1350) * 0.94;
+        post.style.transform = 'scale(' + s + ')'; post.style.transformOrigin = 'center';
+      } else {
+        fb.removeAttribute('style'); post.style.transform = 'scale(0.3)'; post.style.transformOrigin = 'top left';
+      }
+    });
+  });
+</script>
+</body>
+</html>

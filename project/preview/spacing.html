@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- @dsCard group="Spacing" name="Spacing" subtitle="4 px base scale, 1–24" viewport="700x320" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spacing scale</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px 28px; display: flex; flex-direction: column; gap: 6px; }
+  .row { display: grid; grid-template-columns: 70px 80px 1fr; gap: 16px; align-items: center; font-family: var(--font-mono); font-size: 11px; color: var(--fg-muted); }
+  .row .tk { font-family: var(--font-heading); font-weight: 500; color: var(--fg-strong); font-size: 12px; }
+  .bar { height: 14px; background: var(--esp-blue); border-radius: 2px; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0 0 8px; font-weight: 500; }
+</style>
+</head>
+<body>
+  <h3>Spacing · 4 px base</h3>
+  <div class="row"><span class="tk">space-1</span><span>4 px</span><div class="bar" style="width:4px"></div></div>
+  <div class="row"><span class="tk">space-2</span><span>8 px</span><div class="bar" style="width:8px"></div></div>
+  <div class="row"><span class="tk">space-3</span><span>12 px</span><div class="bar" style="width:12px"></div></div>
+  <div class="row"><span class="tk">space-4</span><span>16 px</span><div class="bar" style="width:16px"></div></div>
+  <div class="row"><span class="tk">space-6</span><span>24 px</span><div class="bar" style="width:24px"></div></div>
+  <div class="row"><span class="tk">space-8</span><span>32 px</span><div class="bar" style="width:32px"></div></div>
+  <div class="row"><span class="tk">space-12</span><span>48 px</span><div class="bar" style="width:48px"></div></div>
+  <div class="row"><span class="tk">space-16</span><span>64 px</span><div class="bar" style="width:64px"></div></div>
+  <div class="row"><span class="tk">space-24</span><span>96 px</span><div class="bar" style="width:96px"></div></div>
+</body>
+</html>

@@ -1,0 +1,374 @@
+/* =============================================================
+   ESP Renewables — Colors & Typography
+   Based on the ESP Renewables Brand Book (June 2023)
+   Palette: ESP Blue #003057 · ESP Green #bad739 · White #ffffff
+   Type:    Exo 2 Medium (headings) · Exo 2 Thin / Light (body)
+   ============================================================= */
+
+/* Exo 2 — self-hosted from the uploaded variable brand font.
+   One file covers the full normal weight range (100–900), including the
+   Thin (200) and Light (300) the brand uses for body copy.
+   Italics aren't in the variable file, so italic 300/500 still come from Google Fonts.
+   NOTE: @import must precede @font-face per CSS spec, so it stays first. */
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,300;1,500&display=swap");
+@font-face {
+  font-family: "Exo 2";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fonts/Exo2-VariableFont_wght.ttf") format("truetype-variations"),
+       url("fonts/Exo2-VariableFont_wght.ttf") format("truetype");
+}
+
+:root {
+  /* ---------- Brand colors ---------- */
+  --esp-blue: #003057;          /* Primary. PMS 540, RGB 0/48/87.  */
+  --esp-green: #bad739;         /* Accent.  PMS 2297. RGB 204/244/33 from book. */
+  --esp-white: #ffffff;
+
+  /* ---------- Tints & shades (derived, NOT in the official book) ---------- */
+  --esp-blue-900: #001b32;      /* deepest navy — backgrounds, footers */
+  --esp-blue-800: #00254a;      /* hover-darken */
+  --esp-blue-700: #003057;      /* = brand blue */
+  --esp-blue-600: #0a4877;      /* secondary surface */
+  --esp-blue-500: #295d85;
+  --esp-blue-300: #6b8aa8;
+  --esp-blue-100: #d5dde6;      /* tinted backgrounds */
+  --esp-blue-050: #eef2f6;
+
+  --esp-green-700: #94ad26;     /* hover-darken */
+  --esp-green-600: #a4c130;
+  --esp-green-500: #bad739;     /* = brand green */
+  --esp-green-300: #d3e578;
+  --esp-green-100: #ecf3c7;
+  --esp-green-050: #f6faea;
+
+  /* ---------- Neutrals ---------- */
+  --neutral-000: #ffffff;
+  --neutral-050: #f7f8f9;
+  --neutral-100: #eef0f2;
+  --neutral-200: #dfe2e6;
+  --neutral-300: #c6cbd1;
+  --neutral-400: #98a0aa;
+  --neutral-500: #6b7480;
+  --neutral-600: #495260;
+  --neutral-700: #2f3742;
+  --neutral-800: #1c2129;
+  --neutral-900: #0e1217;
+
+  /* ---------- Semantic foreground ---------- */
+  --fg-strong:    var(--esp-blue);          /* primary headlines on light */
+  --fg-default:   #0e2236;                  /* body on light */
+  --fg-muted:     #4a5a6e;                  /* secondary on light */
+  --fg-subtle:    #7a8a9d;
+  --fg-on-blue:   var(--esp-white);         /* body on dark navy */
+  --fg-on-blue-muted: #b9c5d2;
+  --fg-on-green:  var(--esp-blue);          /* body on accent green */
+
+  /* ---------- Semantic backgrounds ---------- */
+  --bg-app:       var(--esp-white);
+  --bg-soft:      #f3f6f9;                  /* off-white panels */
+  --bg-tint:      var(--esp-blue-050);
+  --bg-blue:      var(--esp-blue);
+  --bg-blue-deep: var(--esp-blue-900);
+  --bg-green:     var(--esp-green);
+
+  /* ---------- Lines & dividers ---------- */
+  --line-soft:    #e2e7ec;
+  --line:         #cdd5dd;
+  --line-strong:  #98a4b1;
+  --line-on-blue: rgba(255,255,255,0.18);
+
+  /* ---------- Status (PRODUCT-UI ONLY — NOT brand colours) ----------
+     ⚠ The brand book is explicit: "Don't use other colours than ESP Blue, ESP
+     Green and white." These status hues therefore must NEVER appear in brand or
+     marketing material (decks, social, hero, print). They exist only so functional
+     product UI (form errors, system alerts) can meet usability/accessibility needs.
+     Keep them out of anything brand-facing; prefer ESP Blue/Green wherever possible. */
+  --status-success: #2e8a3e;
+  --status-warning: #c98a14;
+  --status-danger:  #b3361f;
+  --status-info:    var(--esp-blue);
+
+  /* ---------- Type ---------- */
+  --font-heading: "Exo 2", "Helvetica Neue", Arial, sans-serif;
+  --font-body:    "Exo 2", "Helvetica Neue", Arial, sans-serif;
+  /* No brand monospace exists; use the platform's own UI monospace — no webfont to host. */
+  --font-mono:    ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* heading weight = Exo 2 Medium (500); body = Exo 2 Thin/Light (200/300).
+     Headings sometimes appear in ALL CAPS in the brand book. */
+  --weight-thin:    200;
+  --weight-light:   300;
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semi:    600;
+
+  /* ---------- Type scale (1.25 minor third, anchored at 16px) ---------- */
+  --fs-display: clamp(48px, 7vw, 96px); /* @kind font */ /* hero / WE ARE HERE statements */
+  --fs-h1: clamp(36px, 4.5vw, 56px); /* @kind font */
+  --fs-h2: 36px;
+  --fs-h3: 28px;
+  --fs-h4: 22px;
+  --fs-h5: 18px;
+  --fs-eyebrow: 13px;                    /* uppercase tracked label */
+  --fs-body-lg: 19px;
+  --fs-body: 16px;
+  --fs-body-sm: 14px;
+  --fs-caption: 12px;
+
+  /* ---------- Line heights ---------- */
+  --lh-tight: 1.05; /* @kind font */
+  --lh-snug: 1.2; /* @kind font */
+  --lh-normal: 1.45; /* @kind font */
+  --lh-relaxed: 1.6; /* @kind font */
+
+  /* ---------- Letter spacing ---------- */
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0; /* @kind other */
+  --tracking-wide: 0.04em;
+  --tracking-eyebrow: 0.18em;            /* uppercase eyebrows */
+
+  /* ---------- Spacing scale ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---------- Radii ---------- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* ---------- Elevation (cool, low-contrast — fits the calm marine palette) ---------- */
+  --shadow-1: 0 1px 2px rgba(0, 48, 87, 0.06), 0 1px 1px rgba(0, 48, 87, 0.04);
+  --shadow-2: 0 4px 12px rgba(0, 48, 87, 0.08), 0 1px 2px rgba(0, 48, 87, 0.04);
+  --shadow-3: 0 10px 28px rgba(0, 48, 87, 0.12), 0 2px 4px rgba(0, 48, 87, 0.06);
+  --shadow-4: 0 24px 60px rgba(0, 48, 87, 0.18), 0 4px 8px rgba(0, 48, 87, 0.08);
+  --shadow-inset-soft: inset 0 0 0 1px rgba(0, 48, 87, 0.06);
+  --shadow-focus-green: 0 0 0 3px rgba(186, 215, 57, 0.45);
+  --shadow-focus-blue:  0 0 0 3px rgba(0, 48, 87, 0.30);
+
+  /* ---------- Brand glow & gradient (calibrated to the OFFICIAL logo/overlay
+       artwork in 2. Logo/OVERLAY + ICON) ----------
+     The 2023 brand book said "no gradients", but ESP's live identity is built on
+     a lime-green ↔ deep-teal/navy transition (the wordmark fill) and a horizontal
+     green→navy overlay background. Sampled hues from the artwork:
+       logo gradient ends:  ESP Green #bad739  ·  teal-blend ~#2f5a4e  ·  ESP Blue #003057
+       overlay bg left edge: forest green #3a644e → navy #003057 (green confined to left ~third)
+     Use ONLY on ESP Blue surfaces, green as the light source — never flip it. */
+  /* The wordmark/icon transition fill (matches logo-esp-*-transparent.png). */
+  --gradient-blue-green: linear-gradient(90deg, var(--esp-blue) 0%, #2f5a4e 52%, var(--esp-green) 100%); /* @kind color */
+  --gradient-green-blue: linear-gradient(90deg, var(--esp-green) 0%, #2f5a4e 48%, var(--esp-blue) 100%); /* @kind color */
+  /* The signature overlay BACKGROUND: muted forest-green on the left fading to navy. */
+  --gradient-overlay-bg: linear-gradient(90deg, #3a644e 0%, var(--esp-blue) 40%, var(--esp-blue) 100%); /* @kind color */
+  /* Green → white vertical fade block (a brand element from the 'Merk elementen' sheet). */
+  --gradient-green-white: linear-gradient(180deg, var(--esp-green) 0%, #ffffff 100%); /* @kind color */
+  /* Green light rising from an edge/corner of a blue field — the "glow". */
+  --glow-green-edge: radial-gradient(120% 120% at 100% 120%, rgba(186,215,57,0.55) 0%, rgba(186,215,57,0.12) 28%, transparent 52%); /* @kind color */
+  /* Soft green halo as box-shadow, for lifting elements off a navy background. */
+  --glow-green-sm: 0 0 24px -6px rgba(186, 215, 57, 0.45); /* @kind shadow */
+  --glow-green-md: 0 0 48px -8px rgba(186, 215, 57, 0.50); /* @kind shadow */
+  --glow-green-lg: 0 0 96px -12px rgba(186, 215, 57, 0.55); /* @kind shadow */
+  /* Inset green rim — a green edge glowing inward on a blue panel. */
+  --glow-green-rim: inset 0 0 60px -24px rgba(186, 215, 57, 0.9); /* @kind shadow */
+
+  /* ---------- Brand motion ---------- */
+  --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1); /* @kind other */
+  --ease-emphasised: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --dur-fast: 140ms; /* @kind other */
+  --dur-base: 240ms; /* @kind other */
+  --dur-slow: 420ms; /* @kind other */
+
+  /* ---------- Brand motif geometry ---------- */
+  --motif-skew: -22deg; /* @kind other */ /* angle of the parallelogram overlay & the WE ARE HERE rule */
+  --motif-rule-thickness: 2px; /* @kind spacing */
+
+  /* ---------- Layout ---------- */
+  --container-max: 1240px;
+  --gutter: clamp(20px, 4vw, 56px); /* @kind spacing */
+}
+
+/* ============================================================ */
+/* Element defaults                                              */
+/* ============================================================ */
+
+html, body {
+  font-family: var(--font-body);
+  font-weight: var(--weight-light);
+  font-size: var(--fs-body);
+  line-height: var(--lh-relaxed);
+  color: var(--fg-default);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-medium);
+  color: var(--fg-strong);
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--lh-snug);
+  margin: 0 0 var(--space-4) 0;
+  text-wrap: balance;
+}
+
+h1 { font-size: var(--fs-h1); line-height: var(--lh-tight); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h4 { font-size: var(--fs-h4); }
+h5 { font-size: var(--fs-h5); letter-spacing: 0; }
+
+p {
+  margin: 0 0 var(--space-4) 0;
+  font-weight: var(--weight-light);
+  line-height: var(--lh-relaxed);
+  color: var(--fg-default);
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--esp-blue);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  transition: color var(--dur-fast) var(--ease-standard), opacity var(--dur-fast);
+}
+a:hover { color: var(--esp-blue-600); }
+
+small { font-size: var(--fs-caption); color: var(--fg-muted); }
+
+code, pre, kbd, samp {
+  font-family: var(--font-mono);
+  font-size: 0.95em;
+}
+
+/* ============================================================ */
+/* Utility text patterns                                         */
+/* ============================================================ */
+
+.t-eyebrow {
+  font-family: var(--font-heading);
+  font-size: var(--fs-eyebrow);
+  font-weight: var(--weight-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  color: var(--fg-muted);
+}
+
+.t-display {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-medium);
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-strong);
+  text-transform: uppercase;          /* matches the brandbook's all-caps statements */
+  text-wrap: balance;
+}
+
+.t-statement {                         /* 'WE ARE HERE' style */
+  font-family: var(--font-heading);
+  font-weight: var(--weight-medium);
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  color: var(--esp-blue);
+}
+
+.t-thin {
+  font-weight: var(--weight-thin);
+}
+
+.t-mono {
+  font-family: var(--font-mono);
+}
+
+/* On-dark variants */
+.on-blue {
+  color: var(--fg-on-blue);
+  background: var(--bg-blue);
+}
+.on-blue h1, .on-blue h2, .on-blue h3, .on-blue h4, .on-blue h5 { color: var(--esp-white); }
+.on-blue .t-eyebrow { color: var(--esp-green); }
+.on-blue p { color: var(--fg-on-blue-muted); }
+
+/* ============================================================ */
+/* Brand motif: the angled parallelogram rule (WE ARE HERE)      */
+/* ============================================================ */
+
+.motif-rule {
+  --c: var(--esp-green);
+  position: relative;
+  display: inline-block;
+  padding: var(--space-3) var(--space-12) var(--space-3) var(--space-6);
+}
+.motif-rule::before,
+.motif-rule::after {
+  content: "";
+  position: absolute;
+  background: var(--c);
+  height: var(--motif-rule-thickness);
+  width: 64%;
+  transform-origin: right center;
+}
+.motif-rule::before { top: 0;    right: 0; transform: skewX(var(--motif-skew)); }
+.motif-rule::after  { bottom: 0; right: 0; }
+
+/* ============================================================ */
+/* Brand glow: green light on an ESP Blue surface                */
+/* ============================================================ */
+
+/* A blue panel with green light glowing in from the bottom-right corner.
+   This is ESP's signature "green edge on blue". Layer content above ::after. */
+.esp-glow-surface {
+  position: relative;
+  background: var(--esp-blue);
+  color: var(--esp-white);
+  overflow: hidden;
+  isolation: isolate;
+}
+.esp-glow-surface > * { position: relative; z-index: 1; }
+.esp-glow-surface::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--glow-green-edge);
+  pointer-events: none;
+}
+/* Pick the corner the light comes from. */
+.esp-glow-surface.glow-tl::after { background: radial-gradient(120% 120% at 0% 0%,   rgba(186,215,57,0.55) 0%, rgba(186,215,57,0.12) 28%, transparent 52%); }
+.esp-glow-surface.glow-tr::after { background: radial-gradient(120% 120% at 100% 0%, rgba(186,215,57,0.55) 0%, rgba(186,215,57,0.12) 28%, transparent 52%); }
+.esp-glow-surface.glow-bl::after { background: radial-gradient(120% 120% at 0% 100%, rgba(186,215,57,0.55) 0%, rgba(186,215,57,0.12) 28%, transparent 52%); }
+.esp-glow-surface.glow-br::after { background: var(--glow-green-edge); }
+/* A bright green seam glowing along one edge (default: left). */
+.esp-glow-surface.glow-seam::after {
+  background: linear-gradient(90deg, rgba(186,215,57,0.85) 0%, rgba(186,215,57,0.18) 6%, transparent 22%);
+}
+
+/* The blue→green gradient fill, e.g. for the icon transition or accents. */
+.esp-gradient        { background-image: var(--gradient-blue-green); }
+.esp-gradient-reverse{ background-image: var(--gradient-green-blue); }
+
+/* The signature overlay background: horizontal forest-green → navy.
+   This is what sits behind the white logo lockups. */
+.esp-overlay-bg { background-color: var(--esp-blue); background-image: var(--gradient-overlay-bg); color: var(--esp-white); }
+
+/* Green halo for lifting a card/logo off a navy background. */
+.esp-glow-halo { box-shadow: var(--glow-green-md); }
+/* Inset green rim glowing inward on a blue panel. */
+.esp-glow-rim  { box-shadow: var(--glow-green-rim); }

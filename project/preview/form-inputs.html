@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Form inputs" subtitle="Default · focused · error · select · checkbox" viewport="700x280" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Form inputs</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+  label { font-family: var(--font-heading); font-weight: 500; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg-muted); display: block; margin-bottom: 6px; }
+  input, select, textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; font-family: var(--font-heading); font-weight: 300; font-size: 14px; color: var(--fg-strong); background: white; border: 1px solid var(--line); border-radius: 8px; outline: none; box-shadow: inset 0 0 0 1px rgba(0,48,87,0.06); }
+  input:focus { border-color: var(--esp-blue); box-shadow: 0 0 0 3px rgba(186,215,57,0.45); }
+  .focused { border-color: var(--esp-blue) !important; box-shadow: 0 0 0 3px rgba(186,215,57,0.45) !important; }
+  .err { border-color: #b3361f !important; box-shadow: 0 0 0 3px rgba(179,54,31,0.18) !important; }
+  .help { font-family: var(--font-heading); font-weight: 300; font-size: 12px; color: var(--fg-muted); margin-top: 6px; }
+  .help.error { color: #b3361f; }
+  .check { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 300; color: var(--fg-default); }
+  .check input { width: 16px; height: 16px; accent-color: var(--esp-blue); }
+</style>
+</head>
+<body>
+  <div><label>Name</label><input value="Mara Lindqvist" /><div class="help">As it should appear in introductions.</div></div>
+  <div><label>Email · focused</label><input class="focused" value="mara@example.com" /><div class="help">We never share. Promise.</div></div>
+  <div><label>Specialism</label><select><option>(Offshore) AC &amp; DC substations</option><option>Offshore wind</option><option>Onshore wind</option><option>Grid operations</option><option>Energy storage (BESS)</option><option>Hydrogen</option><option>Solar</option></select></div>
+  <div><label>Phone · error</label><input class="err" value="+44 0" /><div class="help error">Phone number looks incomplete.</div></div>
+  <div style="grid-column: 1 / -1"><label class="check"><input type="checkbox" checked /> I'd like to hear about partnerships and project work.</label></div>
+</body>
+</html>

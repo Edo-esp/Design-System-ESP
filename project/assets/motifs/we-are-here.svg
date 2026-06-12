@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" width="600" height="120">
+  <title>WE ARE HERE rule motif</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <line x1="280" y1="14" x2="510" y2="80"></line>
+    <line x1="510" y1="80" x2="595" y2="80"></line>
+  </g>
+  <text x="525" y="68" text-anchor="end" font-family="&#39;Exo 2&#39;, system-ui, sans-serif" font-size="32" font-weight="500" font-style="italic" letter-spacing="0.04em" fill="#003057">&#39;WE ARE HERE&#39;</text>
+</svg>

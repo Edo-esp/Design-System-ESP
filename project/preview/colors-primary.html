@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- @dsCard group="Colors" name="Primary colors" subtitle="ESP Blue · ESP Green · White" viewport="700x240" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brand colors</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+  .swatch { padding: 24px 28px; display: flex; flex-direction: column; justify-content: space-between; min-height: 240px; }
+  .swatch .name { font-family: var(--font-heading); font-weight: 500; font-size: 22px; letter-spacing: -0.01em; }
+  .swatch .vals { display: flex; flex-direction: column; gap: 2px; font-family: var(--font-mono); font-size: 11px; line-height: 1.6; }
+  .blue { background: var(--esp-blue); color: white; }
+  .blue .vals { color: rgba(255,255,255,0.75); }
+  .green { background: var(--esp-green); color: var(--esp-blue); }
+  .green .vals { color: rgba(0,48,87,0.7); }
+  .white { background: var(--esp-white); color: var(--esp-blue); border-right: 1px solid var(--line-soft); border-left: 1px solid var(--line-soft); }
+  .white .vals { color: var(--fg-muted); }
+</style>
+</head>
+<body>
+  <div class="swatch blue">
+    <div class="name">ESP Blue</div>
+    <div class="vals"><span>HEX  #003057</span><span>RGB  0 48 87</span><span>CMYK 100 57 12 66</span><span>PMS  540</span></div>
+  </div>
+  <div class="swatch green">
+    <div class="name">ESP Green</div>
+    <div class="vals"><span>HEX  #bad739</span><span>RGB  204 244 33</span><span>PMS  2297</span><span>note  no transparency</span></div>
+  </div>
+  <div class="swatch white">
+    <div class="name">White</div>
+    <div class="vals"><span>HEX  #ffffff</span><span>RGB  255 255 255</span><span>role base surface</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP Renewables — LinkedIn campaign</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #11161c; }
+  body { font-family: var(--font-heading); }
+
+  /* ---- Gallery shell ---- */
+  .page-head { color: #fff; padding: 32px 40px 8px; }
+  .page-head h1 { font-size: 22px; font-weight: 500; margin: 0 0 6px; color: #fff; letter-spacing: 0.01em; }
+  .page-head p { font-size: 13px; font-weight: 300; color: #9fb0c0; margin: 0; font-family: var(--font-mono); }
+  .gallery { display: flex; flex-wrap: wrap; gap: 28px; padding: 24px 40px 60px; align-items: flex-start; }
+  .frame { width: 360px; }
+  .frame .cap { color: #9fb0c0; font-family: var(--font-mono); font-size: 11px; margin: 10px 2px 0; letter-spacing: 0.02em; }
+  .frame .scaler { width: 360px; height: 450px; overflow: hidden; border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
+  .frame .scaler .post { transform: scale(0.3333); transform-origin: top left; }
+
+  /* ---- The post canvas: exactly 1080 x 1350 ---- */
+  .post {
+    position: relative; width: 1080px; height: 1350px; overflow: hidden;
+    background: var(--esp-blue); color: #fff; font-family: var(--font-heading);
+  }
+  .post .photo { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  /* Navy scrim for legibility — flat ESP Blue, varying opacity (transparency is allowed). */
+  .post .scrim { position: absolute; inset: 0; }
+  /* Green glow — the brand light source on ESP Blue. Screen-blended so it reads as light. */
+  .post .glow { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
+  .post .logo { position: absolute; top: 64px; left: 72px; height: 46px; z-index: 5; }
+  .post .wah-rule { position: absolute; z-index: 5; }
+  .post .content { position: absolute; z-index: 5; left: 72px; right: 72px; }
+  .post .eyebrow { font-size: 22px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--esp-green); }
+  .post .statement { font-weight: 500; font-style: italic; text-transform: uppercase; line-height: 0.96; letter-spacing: -0.01em; color: #fff; }
+  .post .title { font-weight: 500; line-height: 1.02; letter-spacing: -0.01em; color: #fff; }
+  .post .sub { font-weight: 300; line-height: 1.45; color: rgba(255,255,255,0.86); }
+  .post .url { position: absolute; left: 72px; bottom: 60px; z-index: 5; font-weight: 300; font-size: 26px; letter-spacing: 0.04em; color: rgba(255,255,255,0.9); }
+  .post .cta { display: inline-block; background: var(--esp-green); color: var(--esp-blue); font-weight: 500; font-size: 30px; padding: 20px 40px; border-radius: 999px; letter-spacing: 0.01em; }
+
+  /* WE ARE HERE angled rule */
+  .wah { position: relative; display: inline-block; font-weight: 500; font-style: italic; text-transform: uppercase; color: var(--esp-green); padding: 16px 0 16px 90px; letter-spacing: 0.14em; }
+  .wah::before, .wah::after { content: ""; position: absolute; left: 0; height: 3px; background: var(--esp-green); }
+  .wah::before { top: 0; width: 100%; transform: skewX(-22deg); transform-origin: left center; }
+  .wah::after { bottom: 0; width: 36%; }
+
+  /* ---- Export / solo mode: show one post at native 1080x1350 at origin ---- */
+  html.solo { background: #fff; }
+  html.solo .page-head, html.solo .frame .cap { display: none; }
+  html.solo .gallery { display: block; padding: 0; gap: 0; }
+  html.solo .frame { display: none; width: 1080px; }
+  html.solo .frame.show { display: block; }
+  html.solo .frame.show .scaler { width: 1080px; height: 1350px; overflow: visible; border-radius: 0; box-shadow: none; }
+  html.solo .frame.show .scaler .post { transform: none; }
+</style>
+</head>
+<body>
+  <div class="page-head">
+    <h1>ESP Renewables — LinkedIn campaign</h1>
+    <p>5 posts · portrait 1080×1350 · photo + green-on-blue glow</p>
+  </div>
+  <div class="gallery">
+
+    <!-- POST 1 — Hero statement -->
+    <div class="frame" data-post="1">
+      <div class="scaler"><div class="post">
+        <div class="photo" style="background-image:url('../assets/imagery/offshore-windfarm-platform.jpg')"></div>
+        <div class="scrim" style="background:linear-gradient(180deg, rgba(0,48,87,0.30) 0%, rgba(0,48,87,0.20) 38%, rgba(0,48,87,0.86) 78%, rgba(0,48,87,0.96) 100%)"></div>
+        <div class="glow" style="background:radial-gradient(80% 55% at 18% 108%, rgba(186,215,57,0.85) 0%, rgba(186,215,57,0.18) 36%, transparent 62%)"></div>
+        <img class="logo" src="../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+        <div class="content" style="bottom:150px">
+          <div class="eyebrow" style="margin-bottom:26px">Connected by energy</div>
+          <div style="width:360px; margin-bottom:30px"><svg viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto;overflow:visible"><polyline points="66,32 150,100 232,100" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt"></polyline><text x="142" y="92" text-anchor="start" font-family="'Exo 2',system-ui,sans-serif" font-size="34" font-weight="500" font-style="italic" letter-spacing="0.04em" fill="#bad739">'WE ARE HERE'</text></svg></div>
+          <div class="statement" style="font-size:104px">Adding value<br>to the energy<br>transition</div>
+        </div>
+        <div class="url">www.esp-renewables.com</div>
+      </div></div>
+      <div class="cap">01 · Brand statement</div>
+    </div>
+
+    <!-- POST 2 — Strength by Knowledge -->
+    <div class="frame" data-post="2">
+      <div class="scaler"><div class="post">
+        <div class="photo" style="background-image:url('../assets/imagery/helicopter-rescue-team.jpg'); inset:0 0 46% 0"></div>
+        <div class="scrim" style="background:linear-gradient(180deg, rgba(0,48,87,0) 30%, rgba(0,48,87,0.85) 50%, var(--esp-blue) 58%)"></div>
+        <div class="glow" style="background:radial-gradient(70% 40% at 100% 64%, rgba(186,215,57,0.8) 0%, rgba(186,215,57,0.15) 34%, transparent 58%)"></div>
+        <img class="logo" src="../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+        <div class="content" style="top:680px">
+          <div class="eyebrow" style="margin-bottom:24px">Our motto</div>
+          <div class="title" style="font-size:96px; font-style:italic; text-transform:uppercase">Strength by<br>Knowledge</div>
+          <div class="sub" style="font-size:30px; margin-top:34px; max-width:880px">A trusted network of renewable-energy experts — supporting projects from the early tender stage, through operations, to decommissioning. For over 20 years.</div>
+        </div>
+      </div></div>
+      <div class="cap">02 · Motto / who we are</div>
+    </div>
+
+    <!-- POST 3 — Connected by energy / network -->
+    <div class="frame" data-post="3">
+      <div class="scaler"><div class="post">
+        <div class="photo" style="background-image:url('../assets/imagery/solar-farm-aerial.jpg'); inset:54% 0 0 0"></div>
+        <div class="scrim" style="background:linear-gradient(180deg, var(--esp-blue) 40%, rgba(0,48,87,0.86) 52%, rgba(0,48,87,0.20) 66%, rgba(0,48,87,0.10) 100%)"></div>
+        <div class="glow" style="background:radial-gradient(64% 40% at 6% 8%, rgba(186,215,57,0.7) 0%, rgba(186,215,57,0.12) 36%, transparent 56%)"></div>
+        <img class="logo" src="../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+        <div class="content" style="top:230px">
+          <div class="eyebrow" style="margin-bottom:26px">Connected by energy</div>
+          <div class="title" style="font-size:88px">A trusting<br>network of<br>experts.</div>
+          <div class="sub" style="font-size:30px; margin-top:34px; max-width:840px">Across substations, offshore &amp; onshore wind, grid operations, storage, hydrogen and solar — always on the journey to net-zero.</div>
+        </div>
+      </div></div>
+      <div class="cap">03 · The network</div>
+    </div>
+
+    <!-- POST 4 — Focus areas -->
+    <div class="frame" data-post="4">
+      <div class="scaler"><div class="post">
+        <div class="photo" style="background-image:url('../assets/imagery/onshore-substation.jpg'); inset:0 0 68% 0"></div>
+        <div class="scrim" style="background:linear-gradient(180deg, rgba(0,48,87,0.25) 0%, rgba(0,48,87,0.70) 22%, var(--esp-blue) 34%)"></div>
+        <div class="glow" style="background:radial-gradient(60% 32% at 100% 40%, rgba(186,215,57,0.7) 0%, rgba(186,215,57,0.12) 38%, transparent 60%)"></div>
+        <img class="logo" src="../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+        <div class="content" style="top:470px">
+          <div class="eyebrow" style="margin-bottom:22px">What we do</div>
+          <div class="title" style="font-size:64px; margin-bottom:48px">Seven focus areas,<br>one network.</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px 40px">
+            <div class="fa">(Offshore) AC &amp; DC substations</div>
+            <div class="fa">Offshore wind</div>
+            <div class="fa">Onshore wind</div>
+            <div class="fa">Grid operations</div>
+            <div class="fa">Energy storage (BESS)</div>
+            <div class="fa">Hydrogen</div>
+            <div class="fa">Solar</div>
+          </div>
+        </div>
+        <div class="url">www.esp-renewables.com</div>
+      </div></div>
+      <div class="cap">04 · Focus areas</div>
+    </div>
+
+    <!-- POST 5 — Join the network (CTA) -->
+    <div class="frame" data-post="5">
+      <div class="scaler"><div class="post">
+        <div class="photo" style="background-image:url('../assets/imagery/offshore-turbine-vessel.jpg')"></div>
+        <div class="scrim" style="background:linear-gradient(180deg, rgba(0,48,87,0.50) 0%, rgba(0,48,87,0.35) 30%, rgba(0,48,87,0.88) 72%, rgba(0,48,87,0.97) 100%)"></div>
+        <div class="glow" style="background:radial-gradient(78% 50% at 92% 104%, rgba(186,215,57,0.85) 0%, rgba(186,215,57,0.18) 36%, transparent 62%)"></div>
+        <img class="logo" src="../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+        <div class="content" style="bottom:300px">
+          <div class="eyebrow" style="margin-bottom:26px">Join our network</div>
+          <div class="title" style="font-size:92px">Become part<br>of the team.</div>
+          <div class="sub" style="font-size:30px; margin-top:30px; max-width:840px">We're always looking for consultants with experience across renewables. Reliable, honest partnerships.</div>
+        </div>
+        <div style="position:absolute; left:72px; bottom:120px; z-index:5"><span class="cta">esp-renewables.com</span></div>
+      </div></div>
+      <div class="cap">05 · Join / CTA</div>
+    </div>
+
+  </div>
+
+  <style>
+    .post .fa { position: relative; font-weight: 500; font-size: 34px; color: #fff; padding-left: 34px; line-height: 1.1; }
+    .post .fa::before { content: ""; position: absolute; left: 0; top: 12px; width: 16px; height: 16px; background: var(--esp-green); border-radius: 3px; transform: skewX(-22deg); }
+  </style>
+
+  <script>
+    // Solo/export mode: ?solo=N renders only post N at native 1080x1350.
+    (function(){
+      const m = new URLSearchParams(location.search).get('solo');
+      if (m) showSolo(parseInt(m,10));
+    })();
+    function showSolo(n){
+      document.documentElement.classList.add('solo');
+      document.querySelectorAll('.frame').forEach(f => {
+        f.classList.toggle('show', f.getAttribute('data-post') === String(n));
+      });
+    }
+    function showGallery(){
+      document.documentElement.classList.remove('solo');
+      document.querySelectorAll('.frame').forEach(f => f.classList.remove('show'));
+    }
+    window.showSolo = showSolo; window.showGallery = showGallery;
+  </script>
+</body>
+</html>

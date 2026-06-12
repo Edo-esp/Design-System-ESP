@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- @dsCard group="Colors" name="Green scale" subtitle="Derived 050–800 around brand green (500)" viewport="700x170" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Green scale</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px; }
+  .row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+  .chip { aspect-ratio: 1 / 1.1; border-radius: 6px; padding: 10px; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; font-family: var(--font-mono); font-size: 10px; color: var(--esp-blue); }
+  .chip .n { font-family: var(--font-heading); font-weight: 500; font-size: 13px; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0 0 14px; font-weight: 500; }
+</style>
+</head>
+<body>
+  <h3>ESP Green · derived scale</h3>
+  <div class="row">
+    <div class="chip" style="background:#f6faea"><span class="n">050</span><span>#f6faea</span></div>
+    <div class="chip" style="background:#ecf3c7"><span class="n">100</span><span>#ecf3c7</span></div>
+    <div class="chip" style="background:#d3e578"><span class="n">300</span><span>#d3e578</span></div>
+    <div class="chip" style="background:#bad739;outline:2px solid var(--esp-blue);outline-offset:-2px"><span class="n">500 ★</span><span>#bad739</span></div>
+    <div class="chip" style="background:#a4c130"><span class="n">600</span><span>#a4c130</span></div>
+    <div class="chip" style="background:#94ad26;color:white"><span class="n">700</span><span>#94ad26</span></div>
+    <div class="chip" style="background:#7d911f;color:white"><span class="n">800</span><span>#7d911f</span></div>
+  </div>
+</body>
+</html>

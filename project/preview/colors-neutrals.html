@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- @dsCard group="Colors" name="Neutrals" subtitle="Greys for surfaces, lines, body text" viewport="700x170" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neutrals</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px; }
+  .row { display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; }
+  .chip { aspect-ratio: 1; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; font-family: var(--font-mono); font-size: 9.5px; }
+  .chip .n { font-family: var(--font-heading); font-weight: 500; font-size: 12px; }
+  .light { color: var(--fg-strong); }
+  .dark { color: white; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0 0 14px; font-weight: 500; }
+</style>
+</head>
+<body>
+  <h3>Neutrals</h3>
+  <div class="row">
+    <div class="chip light" style="background:#ffffff;outline:1px solid var(--line-soft);outline-offset:-1px"><span class="n">000</span><span>#fff</span></div>
+    <div class="chip light" style="background:#f7f8f9"><span class="n">050</span><span>#f7f8f9</span></div>
+    <div class="chip light" style="background:#eef0f2"><span class="n">100</span><span>#eef0f2</span></div>
+    <div class="chip light" style="background:#dfe2e6"><span class="n">200</span><span>#dfe2e6</span></div>
+    <div class="chip light" style="background:#c6cbd1"><span class="n">300</span><span>#c6cbd1</span></div>
+    <div class="chip dark" style="background:#98a0aa"><span class="n">400</span><span>#98a0aa</span></div>
+    <div class="chip dark" style="background:#6b7480"><span class="n">500</span><span>#6b7480</span></div>
+    <div class="chip dark" style="background:#495260"><span class="n">600</span><span>#495260</span></div>
+    <div class="chip dark" style="background:#0e1217"><span class="n">900</span><span>#0e1217</span></div>
+  </div>
+</body>
+</html>

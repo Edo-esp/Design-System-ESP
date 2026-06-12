@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Cards" subtitle="Insight, featured-on-blue, project w/ image" viewport="700x280" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cards</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 22px; background: var(--bg-soft); display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .card { background: white; border: 1px solid var(--line-soft); border-radius: 14px; box-shadow: 0 4px 12px rgba(0,48,87,0.08), 0 1px 2px rgba(0,48,87,0.04); padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--esp-blue); }
+  .title { font-family: var(--font-heading); font-weight: 500; font-size: 18px; color: var(--esp-blue); line-height: 1.25; letter-spacing: -0.01em; }
+  .body { font-weight: 300; font-size: 13px; line-height: 1.55; color: var(--fg-muted); }
+  .meta { display: flex; gap: 10px; font-size: 11px; color: var(--fg-muted); margin-top: 4px; font-family: var(--font-mono); }
+  .feat { background: var(--esp-blue); color: white; }
+  .feat .eyebrow { color: var(--esp-green); }
+  .feat .title { color: white; }
+  .feat .body, .feat .meta { color: rgba(255,255,255,0.78); }
+  .img { aspect-ratio: 16/9; border-radius: 10px; background-image: url("../assets/imagery/turbine-fog.png"); background-size: cover; background-position: center; margin: -4px -4px 6px -4px; }
+</style>
+</head>
+<body>
+  <article class="card">
+    <span class="eyebrow">Insight</span>
+    <h3 class="title">Why offshore wind needs better cable monitoring</h3>
+    <p class="body">A short read on inter-array cable failures across the North Sea fleet.</p>
+    <div class="meta"><span>4 min read</span><span>· Mar 2026</span></div>
+  </article>
+  <article class="card feat">
+    <span class="eyebrow">Featured</span>
+    <h3 class="title">WE ARE HERE — adding value to the renewable transition</h3>
+    <p class="body">A trusting network of consultants, with experience across wind, solar, storage and hydrogen.</p>
+    <div class="meta"><span>About ESP Renewables</span></div>
+  </article>
+  <article class="card">
+    <div class="img"></div>
+    <span class="eyebrow">Project</span>
+    <h3 class="title">Hornsea Three — pre-construction QHSE support</h3>
+    <p class="body">Embedded with the developer for 18 months across permits and procurement.</p>
+  </article>
+</body>
+</html>

@@ -1,0 +1,31 @@
+/* Shared styles for design system preview cards.
+   Each card is a self-contained HTML doc that fills the viewport.
+   Cards have NO outer titles — the asset name renders outside. */
+
+@import url("../colors_and_type.css");
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-app);
+  color: var(--fg-default);
+  overflow: hidden;
+}
+body {
+  display: block;
+  width: 100vw;
+  min-height: 100vh;
+  padding: 24px;
+  box-sizing: border-box;
+}
+.card-on-blue {
+  background: var(--esp-blue);
+  color: var(--esp-white);
+}
+.card-on-blue h1, .card-on-blue h2, .card-on-blue h3 { color: var(--esp-white); }
+.card-on-blue p { color: var(--fg-on-blue-muted); }
+.row { display: flex; gap: 16px; align-items: stretch; }
+.col { display: flex; flex-direction: column; gap: 8px; }
+.label { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; color: var(--fg-muted); }
+.label-on-blue { color: var(--esp-green); }
+.mono { font-family: var(--font-mono); font-size: 12px; color: var(--fg-muted); }

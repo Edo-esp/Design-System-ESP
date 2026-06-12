@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Iconography" subtitle="Official ESP icon set — core values + contact, green & navy" viewport="700x360" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Iconography</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 22px 26px; display: flex; flex-direction: column; gap: 18px; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0 0 12px; font-weight: 500; }
+  .grid { display: flex; gap: 18px; flex-wrap: wrap; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 116px; }
+  .pair { display: flex; gap: 8px; }
+  .chip { width: 54px; height: 54px; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+  .chip.light { background: #fff; border: 1px solid var(--line-soft); }
+  .chip.dark { background: var(--esp-blue); }
+  .chip.green { background: var(--esp-green); }
+  .chip img { max-width: 36px; max-height: 36px; }
+  .name { font-family: var(--font-heading); font-weight: 500; font-size: 12px; color: var(--esp-blue); text-align: center; line-height: 1.2; }
+  .val { font-family: var(--font-mono); font-size: 10px; color: var(--fg-muted); text-align: center; margin-top: -4px; }
+  .note { font-family: var(--font-heading); font-weight: 300; font-size: 12px; color: var(--fg-muted); margin: 0; }
+  .note b { color: var(--fg-strong); font-weight: 500; }
+</style>
+</head>
+<body>
+  <div>
+    <h3>Core-value icons — green on white · navy on white</h3>
+    <div class="grid">
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/knowledge-green.png" alt=""></div><div class="chip light"><img src="../assets/brand-icons/knowledge-navy.png" alt=""></div></div><div class="name">Strength by Knowledge</div><div class="val">head + gears</div></div>
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/partnership-green.png" alt=""></div><div class="chip light"><img src="../assets/brand-icons/partnership-navy.png" alt=""></div></div><div class="name">Integrity &amp; partnership</div><div class="val">handshake</div></div>
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/performance-green.png" alt=""></div><div class="chip light"><img src="../assets/brand-icons/performance-navy.png" alt=""></div></div><div class="name">Performance</div><div class="val">gauge</div></div>
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/planet-green.png" alt=""></div><div class="chip light"><img src="../assets/brand-icons/planet-navy.png" alt=""></div></div><div class="name">Planet</div><div class="val">globe</div></div>
+    </div>
+  </div>
+  <div>
+    <h3>Contact icons — navy on white · green on navy · navy on green</h3>
+    <div class="grid">
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/office-navy.png" alt=""></div><div class="chip dark"><img src="../assets/brand-icons/office-green.png" alt=""></div><div class="chip green"><img src="../assets/brand-icons/office-navy.png" alt=""></div></div><div class="name">Office</div></div>
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/web-navy.png" alt=""></div><div class="chip dark"><img src="../assets/brand-icons/web-green.png" alt=""></div><div class="chip green"><img src="../assets/brand-icons/web-navy.png" alt=""></div></div><div class="name">Website</div></div>
+      <div class="item"><div class="pair"><div class="chip light"><img src="../assets/brand-icons/phone-navy.png" alt=""></div><div class="chip dark"><img src="../assets/brand-icons/phone-green.png" alt=""></div><div class="chip green"><img src="../assets/brand-icons/phone-navy.png" alt=""></div></div><div class="name">Phone</div></div>
+    </div>
+  </div>
+  <p class="note">ESP's <b>official icon set</b>, each in <b>green</b> and <b>navy</b>. Core-value icons map 1:1 to the brand values. Works green-on-navy, navy-on-white and navy-on-green. No emoji.</p>
+</body>
+</html>

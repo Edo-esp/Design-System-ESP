@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- @dsCard group="Colors" name="Blue scale" subtitle="Derived 050–900 around brand blue (700)" viewport="700x170" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blue scale</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px; }
+  .row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; }
+  .chip { aspect-ratio: 1 / 1.1; border-radius: 6px; padding: 10px; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; font-family: var(--font-mono); font-size: 10px; }
+  .chip .n { font-family: var(--font-heading); font-weight: 500; font-size: 13px; letter-spacing: 0; }
+  .light { color: var(--fg-default); }
+  .dark { color: white; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0 0 14px; font-weight: 500; }
+</style>
+</head>
+<body>
+  <h3>ESP Blue · derived scale</h3>
+  <div class="row">
+    <div class="chip light" style="background:#eef2f6"><span class="n">050</span><span>#eef2f6</span></div>
+    <div class="chip light" style="background:#d5dde6"><span class="n">100</span><span>#d5dde6</span></div>
+    <div class="chip light" style="background:#6b8aa8"><span class="n">300</span><span>#6b8aa8</span></div>
+    <div class="chip dark" style="background:#295d85"><span class="n">500</span><span>#295d85</span></div>
+    <div class="chip dark" style="background:#0a4877"><span class="n">600</span><span>#0a4877</span></div>
+    <div class="chip dark" style="background:#003057;outline:2px solid var(--esp-green);outline-offset:-2px"><span class="n">700 ★</span><span>#003057</span></div>
+    <div class="chip dark" style="background:#00254a"><span class="n">800</span><span>#00254a</span></div>
+    <div class="chip dark" style="background:#001b32"><span class="n">900</span><span>#001b32</span></div>
+  </div>
+</body>
+</html>

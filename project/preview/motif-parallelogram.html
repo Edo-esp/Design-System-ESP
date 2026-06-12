@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- @dsCard group="Brand" name="Motif · parallelogram" subtitle="−22° slab, gradient & glow fill" viewport="700x220" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brand motif · parallelogram</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 0; display: grid; grid-template-columns: 1fr 1fr; }
+  .panel { padding: 28px; min-height: 220px; position: relative; overflow: hidden; }
+  .a { background: white; }
+  .b { background: var(--esp-blue); }
+  .lbl { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--fg-muted); position: relative; z-index: 2; }
+  .b .lbl { color: var(--esp-green); }
+  .note { position: relative; z-index: 2; font-family: var(--font-heading); font-weight: 300; font-size: 13px; color: var(--fg-muted); margin-top: 6px; max-width: 240px; line-height: 1.5; }
+  .b .note { color: rgba(255,255,255,0.7); }
+  .shape { position: absolute; width: 300px; height: 150px; transform: skewX(-22deg); border-radius: 14px; }
+  /* On white: green→navy gradient slab with a soft green glow halo. */
+  .a .shape { right: -56px; bottom: -34px; background-image: var(--gradient-green-blue); box-shadow: 0 0 60px -10px rgba(186,215,57,0.6); }
+  /* On blue: the blue→green gradient slab, glowing — the light reads as part of the surface. */
+  .b .shape { right: -44px; top: -24px; background-image: var(--gradient-blue-green); box-shadow: 0 0 80px -8px rgba(186,215,57,0.55); }
+  /* A second, dimmer green-glow slab filling the opposite corner. */
+  .b .shape.s2 { left: -70px; bottom: -34px; top: auto; right: auto; background-image: none; background: radial-gradient(120% 120% at 0% 100%, rgba(186,215,57,0.5) 0%, rgba(186,215,57,0) 60%); box-shadow: none; }
+</style>
+</head>
+<body>
+  <div class="panel a">
+    <div class="lbl">Parallelogram · gradient on white</div>
+    <div class="note">Skew −22°, rounded corners, green→navy gradient fill with a soft green glow.</div>
+    <div class="shape"></div>
+  </div>
+  <div class="panel b">
+    <div class="lbl">Parallelogram · glow on blue</div>
+    <div class="note">On blue, the blue→green gradient slab glows green — the same light as the rest of the system.</div>
+    <div class="shape"></div>
+    <div class="shape s2"></div>
+  </div>
+</body>
+</html>

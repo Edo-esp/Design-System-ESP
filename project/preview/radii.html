@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- @dsCard group="Spacing" name="Radii" subtitle="xs → pill" viewport="700x200" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Radii</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 28px; display: flex; gap: 22px; align-items: center; justify-content: center; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .box { width: 90px; height: 90px; background: var(--esp-blue); }
+  .name { font-family: var(--font-heading); font-weight: 500; font-size: 12px; color: var(--fg-strong); }
+  .val { font-family: var(--font-mono); font-size: 11px; color: var(--fg-muted); }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="border-radius:2px"></div><span class="name">xs</span><span class="val">2 px</span></div>
+  <div class="item"><div class="box" style="border-radius:4px"></div><span class="name">sm</span><span class="val">4 px</span></div>
+  <div class="item"><div class="box" style="border-radius:8px"></div><span class="name">md</span><span class="val">8 px</span></div>
+  <div class="item"><div class="box" style="border-radius:14px"></div><span class="name">lg</span><span class="val">14 px</span></div>
+  <div class="item"><div class="box" style="border-radius:24px"></div><span class="name">xl</span><span class="val">24 px</span></div>
+  <div class="item"><div class="box" style="border-radius:999px;width:140px"></div><span class="name">pill</span><span class="val">999 px</span></div>
+</body>
+</html>

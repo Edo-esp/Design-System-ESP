@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- @dsCard group="Brand" name="Icon & favicon" subtitle="Official app icons, rounded variants, favicon" viewport="700x280" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Icon & favicon</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px 28px; display: flex; flex-direction: column; gap: 18px; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--fg-muted); margin: 0; font-weight: 500; }
+  .row { display: flex; gap: 20px; align-items: flex-end; flex-wrap: wrap; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .item img { width: 84px; height: 84px; object-fit: contain; box-shadow: 0 4px 12px rgba(0,48,87,0.12); }
+  .item.sq img { border-radius: 0; }
+  .lbl { font-family: var(--font-mono); font-size: 10px; color: var(--fg-muted); text-align: center; max-width: 96px; }
+  .fav { display: flex; gap: 12px; align-items: flex-end; }
+  .fav img { box-shadow: 0 2px 6px rgba(0,48,87,0.18); }
+</style>
+</head>
+<body>
+  <h3>App icon — square &amp; rounded</h3>
+  <div class="row">
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-blue-bg-512px.png" alt=""><span class="lbl">blue bg</span></div>
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-green-bg-512px.png" alt=""><span class="lbl">green bg</span></div>
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-blue-to-green-512px.png" alt=""><span class="lbl">gradient</span></div>
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-green-to-blue-512px.png" alt=""><span class="lbl">gradient rev</span></div>
+    <div class="item"><img src="../assets/logos/icons/icon-esp-rounded-blue-bg-512px.png" alt=""><span class="lbl">rounded blue</span></div>
+    <div class="item"><img src="../assets/logos/icons/icon-esp-rounded-green-bg-512px.png" alt=""><span class="lbl">rounded green</span></div>
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-blue-transparent.png" alt="" style="box-shadow:none"><span class="lbl">mark only</span></div>
+  </div>
+  <h3>Favicon</h3>
+  <div class="fav">
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-blue-bg-128px.png" alt="" style="width:48px;height:48px"><span class="lbl">128</span></div>
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-blue-bg-64px.png" alt="" style="width:32px;height:32px"><span class="lbl">64</span></div>
+    <div class="item sq"><img src="../assets/logos/icons/icon-esp-blue-bg-64px.png" alt="" style="width:16px;height:16px"><span class="lbl">16</span></div>
+  </div>
+</body>
+</html>

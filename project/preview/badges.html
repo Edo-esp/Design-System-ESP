@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Badges & tags" subtitle="Sectors, outline, status" viewport="700x200" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Badges & tags</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 24px 28px; display: flex; flex-direction: column; gap: 18px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .lbl { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--fg-muted); width: 90px; }
+  .tag { font-family: var(--font-heading); font-weight: 500; font-size: 11px; padding: 5px 11px; border-radius: 999px; letter-spacing: 0.06em; }
+  .t-blue { background: var(--esp-blue); color: white; }
+  .t-green { background: var(--esp-green); color: var(--esp-blue); }
+  .t-blue-soft { background: #d5dde6; color: var(--esp-blue); }
+  .t-green-soft { background: #ecf3c7; color: #5d6f1f; }
+  .t-outline { border: 1px solid var(--esp-blue); color: var(--esp-blue); }
+  .t-success { background: #d8ecdb; color: #1f5e2a; }
+  .t-warning { background: #f6e8c8; color: #7a5108; }
+  .t-danger { background: #f3d6cf; color: #7e2715; }
+  .dot { display: inline-block; width: 6px; height: 6px; border-radius: 999px; background: currentColor; margin-right: 6px; vertical-align: 1px; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="lbl">Sectors</span><span class="tag t-blue-soft">(Offshore) AC &amp; DC substations</span><span class="tag t-blue">Offshore wind</span><span class="tag t-blue">Onshore wind</span><span class="tag t-blue-soft">Grid operations</span><span class="tag t-green-soft">Energy storage (BESS)</span><span class="tag t-green">Hydrogen</span><span class="tag t-green">Solar</span></div>
+  <div class="row"><span class="lbl">Outline</span><span class="tag t-outline">Consultant</span><span class="tag t-outline">Developer</span><span class="tag t-outline">Operator</span></div>
+  <div class="row"><span class="lbl">Status</span><span class="tag t-success"><span class="dot"></span>Active</span><span class="tag t-warning"><span class="dot"></span>Pending</span><span class="tag t-danger"><span class="dot"></span>Closed</span></div>
+</body>
+</html>

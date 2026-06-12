@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP Renewables — HSE support available</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #11161c; }
+  body { font-family: var(--font-heading); }
+
+  /* fit-to-viewport preview stage */
+  .stage { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 28px; }
+  .scaler { width: 1080px; height: 1350px; transform: scale(var(--s, 0.5)); transform-origin: center; flex: none; box-shadow: 0 24px 70px rgba(0,0,0,0.55); border-radius: 14px; overflow: hidden; }
+
+  /* the post canvas — 1080 x 1350 */
+  .post {
+    position: relative; width: 1080px; height: 1350px; overflow: hidden;
+    background: var(--esp-blue); color: #fff; font-family: var(--font-heading);
+  }
+  .post .photo { position: absolute; inset: 0; background-size: cover; background-position: 60% center; }
+  .post .scrim { position: absolute; inset: 0; }
+  .post .glow  { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
+  .post .logo  { position: absolute; top: 64px; left: 72px; height: 46px; z-index: 5; }
+  .post .content { position: absolute; z-index: 5; left: 72px; right: 72px; bottom: 118px; }
+  .post .eyebrow { font-size: 24px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--esp-green); margin-bottom: 26px; }
+  .post .title { font-weight: 500; font-size: 84px; line-height: 0.98; letter-spacing: -0.01em; color: #fff; margin: 0; }
+  .post .sub   { font-weight: 300; font-size: 31px; line-height: 1.45; color: rgba(255,255,255,0.88); margin: 36px 0 0; max-width: 880px; }
+
+  /* credential chips */
+  .chips { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 14px;
+    font-weight: 500; font-size: 25px; color: #fff; white-space: nowrap;
+    padding: 14px 26px 14px 22px; border-radius: 999px;
+    border: 1.5px solid rgba(186,215,57,0.55); background: rgba(186,215,57,0.10);
+  }
+  .chip::before { content: ""; width: 14px; height: 14px; background: var(--esp-green); border-radius: 3px; transform: skewX(-22deg); flex: none; }
+
+  /* WE ARE HERE rule — official ESP motif: white diagonal stroke bends to horizontal, green italic tagline beside it */
+  .wah { display: block; width: 500px; margin-top: 48px; }
+  .wah svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+  /* solo/export mode — native 1080x1350, no scaling, white page */
+  html.solo, html.solo body { background: #fff; }
+  html.solo .stage { min-height: 0; padding: 0; display: block; }
+  html.solo .scaler { transform: none; border-radius: 0; box-shadow: none; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="scaler">
+      <div class="post">
+        <div class="photo" style="background-image:url('../assets/imagery/offshore-worker.png')"></div>
+        <div class="scrim" style="background:linear-gradient(180deg, rgba(0,48,87,0.35) 0%, rgba(0,48,87,0.22) 28%, rgba(0,48,87,0.86) 62%, rgba(0,48,87,0.97) 100%)"></div>
+        <div class="glow" style="background:radial-gradient(80% 52% at 14% 106%, rgba(186,215,57,0.85) 0%, rgba(186,215,57,0.18) 36%, transparent 62%)"></div>
+        <img class="logo" src="../assets/logos/logo-esp-green-transparent.png" alt="ESP Renewables">
+        <div class="content">
+          <div class="eyebrow">Capacity available now</div>
+          <h2 class="title">HSE inspection &amp;<br>supervision support.</h2>
+          <p class="sub">Due to a project delay, one of our colleagues has time available to support HSE inspections and supervision on running (offshore) projects. Need temporary support on your project? Feel free to reach out.</p>
+          <div class="chips">
+            <span class="chip">Full GWO certified</span>
+            <span class="chip">Complex energy projects</span>
+            <span class="chip">Offshore-ready</span>
+          </div>
+          <div class="wah"><svg viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg"><polyline points="66,32 150,100 232,100" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt"></polyline><text x="142" y="92" text-anchor="start" font-family="'Exo 2', system-ui, sans-serif" font-size="34" font-weight="500" font-style="italic" letter-spacing="0.04em" fill="#bad739">'WE ARE HERE'</text></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function fit() {
+      if (document.documentElement.classList.contains('solo')) return;
+      var s = Math.min((window.innerHeight - 56) / 1350, (window.innerWidth - 56) / 1080);
+      document.documentElement.style.setProperty('--s', s);
+    }
+    window.addEventListener('resize', fit); fit();
+    // ?solo=1 → native 1080x1350 for clean PNG export
+    if (new URLSearchParams(location.search).get('solo')) document.documentElement.classList.add('solo');
+  </script>
+</body>
+</html>

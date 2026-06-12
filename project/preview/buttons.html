@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Buttons" subtitle="Primary · accent · ghost · text · disabled" viewport="700x180" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Buttons · primary set</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 28px 32px; display: flex; flex-direction: column; gap: 20px; }
+  .row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .lbl { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--fg-muted); width: 80px; }
+  .btn { font-family: var(--font-heading); font-weight: 500; font-size: 14px; padding: 12px 22px; border-radius: 999px; border: 1px solid transparent; cursor: pointer; letter-spacing: 0.02em; }
+  .btn.primary { background: var(--esp-blue); color: white; }
+  .btn.primary:hover { background: #0a4877; }
+  .btn.accent { background: var(--esp-green); color: var(--esp-blue); }
+  .btn.accent:hover { background: #a4c130; }
+  .btn.ghost { background: transparent; color: var(--esp-blue); border-color: var(--esp-blue); }
+  .btn.ghost:hover { background: var(--esp-blue); color: white; }
+  .btn.text { background: transparent; color: var(--esp-blue); border-radius: 4px; padding: 10px 4px; border-bottom: 2px solid var(--esp-green); }
+  .btn.disabled { background: var(--esp-blue); color: white; opacity: 0.4; cursor: not-allowed; }
+  .arrow { display: inline-block; margin-left: 8px; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="lbl">Default</span><button class="btn primary">Get in touch <span class="arrow">→</span></button><button class="btn accent">Join the network</button><button class="btn ghost">Read the report</button><button class="btn text">Learn more →</button></div>
+  <div class="row"><span class="lbl">Disabled</span><button class="btn disabled">Submitting…</button></div>
+</body>
+</html>

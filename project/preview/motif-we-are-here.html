@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- @dsCard group="Brand" name="Motif · WE ARE HERE" subtitle="Tagline rule construction" viewport="700x220" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Motif · WE ARE HERE</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { padding: 0; display: grid; grid-template-columns: 1fr 1fr; }
+  .panel { padding: 36px 40px; min-height: 220px; position: relative; display: flex; align-items: center; justify-content: center; }
+  .a { background: white; }
+  .b { background: var(--esp-blue); }
+  .wah { position: relative; padding: 28px 60px 28px 80px; font-family: var(--font-heading); font-weight: 500; font-style: italic; font-size: 28px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .a .wah { color: var(--esp-blue); }
+  .b .wah { color: var(--esp-green); }
+  .wah::before, .wah::after { content: ""; position: absolute; right: 0; height: 2px; background: currentColor; }
+  .wah::before { top: 0;    width: 70%; transform: skewX(-22deg); transform-origin: right center; }
+  .wah::after  { bottom: 0; width: 30%; }
+  .a .wah::before, .a .wah::after { background: #94ad26; }
+  .b .wah::before, .b .wah::after { background: var(--esp-green); }
+</style>
+</head>
+<body>
+  <div class="panel a"><div class="wah">'WE ARE HERE'</div></div>
+  <div class="panel b"><div class="wah">'WE ARE HERE'</div></div>
+</body>
+</html>
